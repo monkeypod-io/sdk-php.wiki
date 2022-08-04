@@ -3,7 +3,7 @@
 MonkeyPod's PHP SDK should be installed using composer:
 ```composer require monkeypod/api```
 
-## Setup and Configuration
+# Setup and Configuration
 
 The two pieces of data you'll need are:
 1. Your API Key
